@@ -57,7 +57,7 @@ graph TD
         Pandas_Engine -->|Generate formatted chart metrics| Charts_Builder[Charts JSON builder]
     end
 
-    subgraph Intelligent Assistant (Natural Language)
+    subgraph Intelligent Assistant 
         FastAPI_Gateway -->|3. Query: 'What is the sum of Revenue?'| Gemini_Router[Gemini Query Router]
         Gemini_Router -->|Analyze schema & map intent| Gemini_API[Google Gemini Generative AI]
         Gemini_API -->|Returns Action JSON: column, operation| Gemini_Router
